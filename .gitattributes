@@ -1,3 +1,5 @@
+PINN_AMpart-heat-transfer/results_num.txt filter=lfs diff=lfs merge=lfs -text
+PINN_AMpart-heat-transfer/results_num_boundary.txt filter=lfs diff=lfs merge=lfs -text
 *.txt filter=lfs diff=lfs merge=lfs -text
 SD-PINN_AMpart-heat-transfer/results_num.txt filter=lfs diff=lfs merge=lfs -text
 SD-PINN_AMpart-heat-transfer/results_num_boundary.txt filter=lfs diff=lfs merge=lfs -text
